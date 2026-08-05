@@ -1,0 +1,219 @@
+.experienceSection {
+  padding: 6rem 0;
+  position: relative;
+}
+
+.timelineContainer {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Vertical Timeline Bar */
+.timelineContainer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  border-radius: var(--radius-full);
+}
+
+@media (min-width: 768px) {
+  .timelineContainer::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 3.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .timelineItem {
+    flex-direction: row;
+    justify-content: flex-between;
+  }
+
+  .timelineItem:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+}
+
+/* Node Dot on Timeline Line */
+.timelineNode {
+  position: absolute;
+  top: 0;
+  left: 11px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 4px solid var(--accent-primary);
+  box-shadow: 0 0 15px var(--accent-primary);
+  z-index: 2;
+}
+
+@media (min-width: 768px) {
+  .timelineNode {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Card Content Container */
+.cardWrapper {
+  width: 100%;
+  padding-left: 3rem;
+}
+
+@media (min-width: 768px) {
+  .cardWrapper {
+    width: 45%;
+    padding-left: 0;
+  }
+
+  .timelineItem:nth-child(odd) .cardWrapper {
+    padding-right: 2rem;
+    text-align: right;
+  }
+
+  .timelineItem:nth-child(even) .cardWrapper {
+    padding-left: 2rem;
+    text-align: left;
+  }
+}
+
+.expCard {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--card-shadow);
+  transition: all var(--transition-normal);
+}
+
+.expCard:hover {
+  border-color: var(--border-color-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.periodBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background: var(--accent-glow-subtle);
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.75rem;
+}
+
+.roleTitle {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.companyMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.timelineItem:nth-child(odd) .companyMeta {
+  @media (min-width: 768px) {
+    justify-content: flex-end;
+  }
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.achievementsList {
+  list-style: none;
+  margin-bottom: 1.25rem;
+}
+
+.achievementItem {
+  position: relative;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding-left: 1.25rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.timelineItem:nth-child(odd) .achievementItem {
+  @media (min-width: 768px) {
+    padding-left: 0;
+    padding-right: 1.25rem;
+  }
+}
+
+.achievementItem::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+  font-weight: bold;
+}
+
+.timelineItem:nth-child(odd) .achievementItem::before {
+  @media (min-width: 768px) {
+    left: auto;
+    right: 0;
+  }
+}
+
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.timelineItem:nth-child(odd) .techTags {
+  @media (min-width: 768px) {
+    justify-content: flex-end;
+  }
+}
+
+.tag {
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
