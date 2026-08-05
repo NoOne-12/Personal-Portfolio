@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naol Gelana — Resume</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --accent: #f59e0b;
+        --accent-dark: #b45309;
+        --text: #0f172a;
+        --muted: #475569;
+        --light: #94a3b8;
+        --border: #e2e8f0;
+        --bg: #ffffff;
+        --tag-bg: #f1f5f9;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f8fafc;
+        color: var(--text);
+        font-size: 13.5px;
+        line-height: 1.55;
+        padding: 2rem;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        max-width: 850px;
+        margin: 0 auto;
+        background: var(--bg);
+        border-radius: 12px;
+        box-shadow: 0 4px 40px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+      }
+
+      /* ── HEADER ── */
+      .header {
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e293b 60%,
+          #292524 100%
+        );
+        color: #fff;
+        padding: 2.5rem 2.75rem 2rem;
+        position: relative;
+      }
+      .header::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6);
+      }
+      .name {
+        font-size: 2.2rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.25rem;
+      }
+      .name span {
+        color: var(--accent);
+      }
+      .title-role {
+        font-size: 1rem;
+        font-weight: 500;
+        color: #cbd5e1;
+        margin-bottom: 1.2rem;
+      }
+      .contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.1rem;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.82rem;
+        color: #94a3b8;
+      }
+      .contact-item a {
+        color: #f59e0b;
+        text-decoration: none;
+      }
+      .dot {
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--accent);
+        display: inline-block;
+      }
+
+      /* ── BODY ── */
+      .body {
+        padding: 2rem 2.75rem;
+      }
+
+      /* ── SECTION ── */
+      .section {
+        margin-bottom: 1.85rem;
+      }
+      .section-title {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--accent-dark);
+        margin-bottom: 0.8rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 2px solid var(--accent);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      /* ── SUMMARY ── */
+      .summary-text {
+        color: var(--muted);
+        font-size: 0.88rem;
+        line-height: 1.7;
+      }
+
+      /* ── SKILLS ── */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.9rem 2rem;
+      }
+      .skill-group {
+      }
+      .skill-group-label {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 0.4rem;
+      }
+      .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem;
+      }
+      .tag {
+        font-size: 0.72rem;
+        font-weight: 500;
+        padding: 0.18rem 0.55rem;
+        background: var(--tag-bg);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--muted);
+      }
+      .tag.accent {
+        background: #fef3c7;
+        border-color: #fbbf24;
+        color: #92400e;
+      }
+
+      /* ── EXPERIENCE / EDUCATION ── */
+      .entry {
+        margin-bottom: 1.4rem;
+      }
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+      .entry-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 0.2rem;
+      }
+      .entry-title {
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .entry-period {
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--accent-dark);
+        background: #fef9ee;
+        border: 1px solid #fde68a;
+        padding: 0.15rem 0.55rem;
+        border-radius: 20px;
+        white-space: nowrap;
+      }
+      .entry-org {
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--accent-dark);
+        margin-bottom: 0.15rem;
+      }
+      .entry-loc {
+        font-size: 0.77rem;
+        color: var(--light);
+        margin-bottom: 0.5rem;
+      }
+      .entry-desc {
+        font-size: 0.83rem;
+        color: var(--muted);
+        margin-bottom: 0.5rem;
+      }
+      .bullet-list {
+        list-style: none;
+        padding: 0;
+      }
+      .bullet-list li {
+        font-size: 0.82rem;
+        color: var(--muted);
+        padding-left: 1rem;
+        position: relative;
+        margin-bottom: 0.25rem;
+        line-height: 1.55;
+      }
+      .bullet-list li::before {
+        content: "▸";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-size: 0.7rem;
+        top: 0.15rem;
+      }
+
+      /* ── PROJECTS ── */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.85rem;
+      }
+      .project-card {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 0.9rem 1rem;
+        background: #fafafa;
+        position: relative;
+        overflow: hidden;
+      }
+      .project-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 3px;
+        height: 100%;
+        background: linear-gradient(180deg, var(--accent), var(--accent-dark));
+      }
+      .project-name {
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 0.25rem;
+      }
+      .project-desc {
+        font-size: 0.77rem;
+        color: var(--muted);
+        margin-bottom: 0.5rem;
+        line-height: 1.5;
+      }
+      .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+      }
+      .project-tags .tag {
+        font-size: 0.67rem;
+        padding: 0.12rem 0.4rem;
+      }
+
+      /* ── PRINT ── */
+      .print-btn-wrap {
+        text-align: center;
+        padding: 1.5rem;
+        background: #f8fafc;
+        border-top: 1px solid var(--border);
+      }
+      .print-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: linear-gradient(135deg, #f59e0b, #ef4444);
+        color: #fff;
+        border: none;
+        padding: 0.75rem 2rem;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(245, 158, 11, 0.35);
+        transition: opacity 0.2s;
+      }
+      .print-btn:hover {
+        opacity: 0.9;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        .page {
+          box-shadow: none;
+          border-radius: 0;
+        }
+        .print-btn-wrap {
+          display: none;
+        }
+        .body {
+          padding: 1.5rem 2rem;
+        }
+        .header {
+          padding: 1.5rem 2rem 1.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- HEADER -->
+      <div class="header">
+        <div class="name">Naol <span>Gelana</span></div>
+        <div class="title-role">
+          Software Engineering Student &nbsp;|&nbsp; Frontend Developer
+          &nbsp;|&nbsp; Java &amp; Spring Boot
+        </div>
+        <div class="contact-row">
+          <span class="contact-item">📍 Adama, Ethiopia</span>
+          <span class="contact-item"
+            >✉️ <a href="mailto:nwrk1724@gmail.com">nwrk1724@gmail.com</a></span
+          >
+          <span class="contact-item"
+            >🔗
+            <a href="https://github.com/NoOne-12" target="_blank"
+              >github.com/NoOne-12</a
+            ></span
+          >
+          <span class="contact-item"
+            >🔗
+            <a
+              href="https://www.linkedin.com/in/naol-g-2a0573320/"
+              target="_blank"
+              >linkedin</a
+            ></span
+          >
+          <span class="contact-item">📱 +251 900 000 000</span>
+        </div>
+      </div>
+
+      <!-- BODY -->
+      <div class="body">
+        <!-- SUMMARY -->
+        <div class="section">
+          <div class="section-title">Professional Summary</div>
+          <p class="summary-text">
+            Motivated and detail-oriented Software Engineering student at Adama
+            Science and Technology University (ASTU), Ethiopia. Passionate about
+            building intuitive and efficient software solutions from the ground
+            up. Experienced in frontend web development, Java-based backend
+            systems, mobile development with Flutter, and database design.
+            Hands-on track record of delivering real-world projects including
+            institutional management systems, AI-powered chatbots, and
+            cross-platform mobile apps. Eager to apply academic knowledge and
+            practical skills in a collaborative, innovation-driven environment.
+          </p>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="section">
+          <div class="section-title">Education</div>
+          <div class="entry">
+            <div class="entry-header">
+              <div class="entry-title">
+                Bachelor of Science — Software Engineering
+              </div>
+              <div class="entry-period">2022 – Present</div>
+            </div>
+            <div class="entry-org">
+              Adama Science and Technology University (ASTU)
+            </div>
+            <div class="entry-loc">📍 Adama, Ethiopia</div>
+            <ul class="bullet-list">
+              <li>
+                Core modules: Data Structures &amp; Algorithms, Object-Oriented
+                Programming, Database Systems, Web Development, Mobile App
+                Development, Software Engineering Principles, Computer Networks,
+                Operating Systems.
+              </li>
+              <li>
+                Active member of the university's coding club and participated
+                in internal hackathons.
+              </li>
+              <li>
+                Completed capstone project: ASTU Clearance &amp; Exit Management
+                System used by the university administration.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+          <div class="section-title">Technical Skills</div>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <div class="skill-group-label">Frontend</div>
+              <div class="skill-tags">
+                <span class="tag accent">HTML5</span>
+                <span class="tag accent">CSS3</span>
+                <span class="tag accent">JavaScript (ES6+)</span>
+                <span class="tag accent">React.js</span>
+                <span class="tag">Responsive Design</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-group-label">Backend &amp; Databases</div>
+              <div class="skill-tags">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-group-label">Mobile &amp; Other Languages</div>
+              <div class="skill-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Python</span>
+                <span class="tag">C++</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-group-label">Tools &amp; Environment</div>
+              <div class="skill-tags">
+                <span class="tag">Git &amp; GitHub</span>
+                <span class="tag">Linux</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">IntelliJ IDEA</span>
+                <span class="tag">Vite</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="section">
+          <div class="section-title">Projects</div>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-name">
+                ASTU Clearance &amp; Exit Management System
+              </div>
+              <div class="project-desc">
+                Institutional web system for managing student clearance
+                workflows, department approvals, and exit processes at ASTU.
+                Features role-based dashboards for students, staff, and admin.
+              </div>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span
+                ><span class="tag">JavaScript</span
+                ><span class="tag">React</span><span class="tag">PHP</span
+                ><span class="tag">MySQL</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">RAGChat Bot</div>
+              <div class="project-desc">
+                AI-powered Retrieval-Augmented Generation chatbot with a
+                Java/Spring Boot REST backend and a clean HTML/CSS frontend
+                delivering context-aware AI conversations in real time.
+              </div>
+              <div class="project-tags">
+                <span class="tag">Java</span><span class="tag">Spring Boot</span
+                ><span class="tag">RAG</span><span class="tag">HTML</span
+                ><span class="tag">CSS</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">Campus Navigator</div>
+              <div class="project-desc">
+                Cross-platform mobile application for university campus
+                navigation with interactive maps, building directories, and
+                indoor turn-by-turn guidance built with Flutter &amp; Dart.
+              </div>
+              <div class="project-tags">
+                <span class="tag">Flutter</span><span class="tag">Dart</span
+                ><span class="tag">Google Maps API</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">Chat App</div>
+              <div class="project-desc">
+                Real-time peer-to-peer chat application built in Java using
+                socket-based messaging and multithreading, supporting multiple
+                concurrent users in private and group rooms.
+              </div>
+              <div class="project-tags">
+                <span class="tag">Java</span><span class="tag">Sockets</span
+                ><span class="tag">Multithreading</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">E-Commerce Store</div>
+              <div class="project-desc">
+                Fully responsive online storefront with product listings,
+                shopping cart, category filters, and checkout flow — built with
+                pure HTML, CSS, and vanilla JavaScript.
+              </div>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span
+                ><span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">Weather App</div>
+              <div class="project-desc">
+                Responsive weather forecast web app fetching live data from a
+                public API. Displays current conditions, 5-day forecasts, and
+                dynamic backgrounds based on weather status.
+              </div>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span
+                ><span class="tag">JavaScript</span
+                ><span class="tag">Weather API</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">QR Code Generator</div>
+              <div class="project-desc">
+                Browser-based tool for instantly generating scannable QR codes
+                from any text or URL. Supports custom sizes and one-click PNG
+                download.
+              </div>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span
+                ><span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-name">Music Player &amp; Image Gallery</div>
+              <div class="project-desc">
+                Web-based music player with playlist management and animated
+                album art, plus a masonry image gallery with lightbox preview
+                and lazy-loading — both built with vanilla web technologies.
+              </div>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span
+                ><span class="tag">JavaScript</span
+                ><span class="tag">Web Audio API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE / INVOLVEMENT -->
+        <div class="section">
+          <div class="section-title">Experience &amp; Involvement</div>
+
+          <div class="entry">
+            <div class="entry-header">
+              <div class="entry-title">
+                Capstone Project Lead — ASTU Clearance System
+              </div>
+              <div class="entry-period">2024 – 2025</div>
+            </div>
+            <div class="entry-org">Adama Science and Technology University</div>
+            <div class="entry-loc">📍 Adama, Ethiopia</div>
+            <ul class="bullet-list">
+              <li>
+                Designed and developed a full-stack web system adopted by ASTU
+                administration to digitize student exit and clearance workflows.
+              </li>
+              <li>
+                Implemented role-based access control for 3 user types: student,
+                department head, and system admin.
+              </li>
+              <li>
+                Built the backend in PHP with a MySQL database and the frontend
+                with React + vanilla JS.
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-header">
+              <div class="entry-title">Independent Software Developer</div>
+              <div class="entry-period">2023 – Present</div>
+            </div>
+            <div class="entry-org">Self-Directed / Freelance</div>
+            <div class="entry-loc">📍 Adama, Ethiopia (Remote)</div>
+            <ul class="bullet-list">
+              <li>
+                Built and shipped 9+ personal and client projects spanning web,
+                mobile, and backend domains.
+              </li>
+              <li>
+                Developed RAGChat Bot using Java and Spring Boot, integrating
+                retrieval-augmented generation for intelligent document Q&amp;A.
+              </li>
+              <li>
+                Created the Campus Navigator mobile app for ASTU students using
+                Flutter and Dart with Google Maps integration.
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-header">
+              <div class="entry-title">
+                Coding Club Member &amp; Participant
+              </div>
+              <div class="entry-period">2022 – Present</div>
+            </div>
+            <div class="entry-org">ASTU Student Tech Community</div>
+            <div class="entry-loc">📍 Adama, Ethiopia</div>
+            <ul class="bullet-list">
+              <li>
+                Participated in internal university hackathons and coding
+                competitions.
+              </li>
+              <li>
+                Collaborated with peers on open-source study projects and shared
+                learning resources.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- LANGUAGES -->
+        <div class="section">
+          <div class="section-title">Languages</div>
+          <div class="skill-tags" style="gap: 0.45rem">
+            <span class="tag accent">Amharic — Native</span>
+            <span class="tag accent">Afaan Oromo — Native</span>
+            <span class="tag">English — Professional Working Proficiency</span>
+          </div>
+        </div>
+      </div>
+      <!-- /body -->
+
+      <!-- PRINT BUTTON -->
+      <div class="print-btn-wrap">
+        <button class="print-btn" onclick="window.print()">
+          ⬇ Download / Print PDF
+        </button>
+      </div>
+    </div>
+    <!-- /page -->
+  </body>
+</html>
