@@ -51,23 +51,13 @@ export default function Skills() {
           })}
         </div>
 
-        {/* Skills Progress Cards Grid */}
+        {/* Skills Grid */}
         <div className={styles.skillsGrid}>
           {currentCategoryObj.skills.map((skill) => (
             <div key={skill.name} className={styles.skillCard}>
-              <div className={styles.skillHeader}>
-                <div className={styles.skillName}>
-                  <CheckCircle2 size={18} style={{ color: 'var(--accent-primary)' }} />
-                  <span>{skill.name}</span>
-                </div>
-                <span className={styles.percentage}>{skill.level}%</span>
-              </div>
-
-              <div className={styles.progressTrack}>
-                <div
-                  className={styles.progressBar}
-                  style={{ width: `${skill.level}%` }}
-                />
+              <div className={styles.skillName}>
+                <CheckCircle2 size={18} style={{ color: 'var(--accent-primary)' }} />
+                <span>{skill.name}</span>
               </div>
             </div>
           ))}

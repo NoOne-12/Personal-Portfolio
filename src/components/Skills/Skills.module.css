@@ -55,7 +55,7 @@
   backdrop-filter: blur(12px);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
-  padding: 1.75rem;
+  padding: 1.25rem 1.5rem;
   box-shadow: var(--card-shadow);
   transition: all var(--transition-fast);
 }
@@ -65,13 +65,6 @@
   transform: translateY(-3px);
 }
 
-.skillHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.85rem;
-}
-
 .skillName {
   display: flex;
   align-items: center;
@@ -79,29 +72,6 @@
   font-size: 1.05rem;
   font-weight: 600;
   color: var(--text-primary);
-}
-
-.percentage {
-  font-family: var(--font-heading);
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--accent-primary);
-}
-
-.progressTrack {
-  width: 100%;
-  height: 8px;
-  background: var(--bg-glass);
-  border-radius: var(--radius-full);
-  overflow: hidden;
-  border: 1px solid var(--border-color);
-}
-
-.progressBar {
-  height: 100%;
-  background: var(--accent-gradient);
-  border-radius: var(--radius-full);
-  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Category Cards Summary view */

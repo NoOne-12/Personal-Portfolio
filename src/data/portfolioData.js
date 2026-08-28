@@ -32,6 +32,29 @@ export const portfolioData = {
   projects: [
     {
       id: "project-1",
+      title: "PROODOS",
+      category: "Full Stack",
+      description:
+        "A full-stack learning platform built with React and Node.js. Helps users create personalized roadmaps, track skills, set learning goals, and visualize their progress and consistency over time.",
+      techStack: [
+        "TypeScript",
+        "NodeJs",
+        "ExpressJs",
+        "HTML",
+        "TailwindCSS",
+        "PosgreSQL",
+        "Prisma",
+      ],
+      liveUrl: "https://proodos-client.vercel.app/",
+      githubUrl: "https://github.com/NoOne-12/Proodos",
+      featured: true,
+      accentColor: "from-emerald-700 to-teal-900",
+      imageTag: "Proodos",
+      imageUrl:
+        "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+    },
+    {
+      id: "project-2",
       title: "RAGChat Bot",
       category: "Backend",
       description:
@@ -44,21 +67,6 @@ export const portfolioData = {
       imageTag: "AI Chatbot",
       imageUrl:
         "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
-    },
-    {
-      id: "project-2",
-      title: "Chat App",
-      category: "Backend",
-      description:
-        "A real-time peer-to-peer chat application built entirely in Java. Features socket-based messaging, multi-user room support, and a clean terminal or GUI interface for seamless communication.",
-      techStack: ["Java", "Java Sockets", "Multithreading"],
-      liveUrl: "#",
-      githubUrl: "https://github.com/NoOne-12/Chat-App-Java-",
-      featured: true,
-      accentColor: "from-blue-700 to-indigo-900",
-      imageTag: "Real-Time Chat",
-      imageUrl:
-        "https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=600&q=80",
     },
     {
       id: "project-3",
@@ -165,6 +173,44 @@ export const portfolioData = {
       imageTag: "Music Player",
       imageUrl:
         "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=80",
+    },
+    {
+      id: "project-10",
+      title: "Full Stack ToDo List",
+      category: "Full Stack",
+      description:
+        "A fullstack task management application built with React, Node.js, Express, and MySQL. Combines a secure RESTful backend with a dynamic, responsive frontend to deliver seamless CRUD operations, persistent storage, and real‑time task updates. Designed for productivity, it offers an intuitive interface, efficient database integration, and scalable architecture for organizing and tracking daily goals with ease.",
+      techStack: [
+        "JavaScript",
+        "NodeJS",
+        "ExpressJs",
+        "HTML",
+        "CSS",
+        "React",
+        "MySQL",
+      ],
+      liveUrl: "https://to-do-list-full-stack-gamma.vercel.app/",
+      githubUrl: "https://github.com/NoOne-12/ToDo-List-FullStack",
+      featured: true,
+      accentColor: "from-emerald-700 to-teal-900",
+      imageTag: "ToDo List",
+      imageUrl:
+        "https://i.pinimg.com/1200x/f2/18/9e/f2189e3d990b2eead3fa482ac14bd00e.jpg",
+    },
+    {
+      id: "project-11",
+      title: "Chat App",
+      category: "Backend",
+      description:
+        "A real-time peer-to-peer chat application built entirely in Java. Features socket-based messaging, multi-user room support, and a clean terminal or GUI interface for seamless communication.",
+      techStack: ["Java", "Java Sockets", "Multithreading"],
+      liveUrl: "#",
+      githubUrl: "https://github.com/NoOne-12/Chat-App-Java-",
+      featured: true,
+      accentColor: "from-blue-700 to-indigo-900",
+      imageTag: "Real-Time Chat",
+      imageUrl:
+        "https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=600&q=80",
     },
   ],
 
@@ -292,7 +338,7 @@ export const portfolioData = {
   ],
 
   contactInfo: {
-    email: "nwrk1724@gmail.com",
+    email: "naolw49@gmail.com",
     phone: "+251 900 000 000",
     location: "Adama, Ethiopia",
     availability: "Open to Internships, Freelance & Entry-Level Roles",
