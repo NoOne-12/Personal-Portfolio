@@ -49,9 +49,9 @@ export const portfolioData = {
       githubUrl: "https://github.com/NoOne-12/Proodos",
       featured: true,
       accentColor: "from-emerald-700 to-teal-900",
-      imageTag: "Proodos",
+      imageTag: "Proodos - Learning Tracker",
       imageUrl:
-        "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+        "https://s0.wp.com/mshots/v1/https%3A%2F%2Fproodos-client.vercel.app?w=800",
     },
     {
       id: "project-2",
