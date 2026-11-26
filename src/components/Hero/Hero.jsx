@@ -86,7 +86,7 @@ export default function Hero() {
           {/* Floating Feature Badges */}
           <div className={`${styles.floatingPill} ${styles.pill1}`}>
             <Sparkles size={16} style={{ color: 'var(--accent-primary)' }} />
-            <span>Java & Spring Boot</span>
+            <span>JavaScript & ExpressJS</span>
           </div>
 
           <div className={`${styles.floatingPill} ${styles.pill2}`}>
